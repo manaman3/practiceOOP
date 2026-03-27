@@ -1,0 +1,6 @@
+D:\Users\dimas\Desktop\ООП\практики\п2\bin\Debug\п2.exe
+D:\Users\dimas\Desktop\ООП\практики\п2\bin\Debug\п2.pdb
+D:\Users\dimas\Desktop\ООП\практики\п2\obj\Debug\п2.csproj.AssemblyReference.cache
+D:\Users\dimas\Desktop\ООП\практики\п2\obj\Debug\п2.csproj.CoreCompileInputs.cache
+D:\Users\dimas\Desktop\ООП\практики\п2\obj\Debug\п2.exe
+D:\Users\dimas\Desktop\ООП\практики\п2\obj\Debug\п2.pdb
